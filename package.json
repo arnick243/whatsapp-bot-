@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-moderation-bot",
+  "version": "1.0.0",
+  "description": "Bot de modération WhatsApp (liens, mentions, statuts)",
+  "main": "moderation-bot.js",
+  "scripts": {
+    "start": "node moderation-bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "@hapi/boom": "^10.0.1",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
